@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!-- Creality logo: rounded outer triangle + rounded inner triangular cutout -->
+  <path fill="#6cb33f" fill-rule="evenodd"
+    d="M10.79 5.19 Q12 3 13.21 5.19
+       L20.54 18.38 Q22 21 19 21
+       L5 21 Q2 21 3.46 18.38 Z
+       M11.42 8.38 Q12 7 12.58 8.38
+       L16.42 17.62 Q17 19 15.5 19
+       L8.5 19 Q7 19 7.58 17.62 Z" />
+</svg>

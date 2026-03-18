@@ -1,0 +1,7 @@
+{
+  "PLA":  {"nozzle": 200, "first_nozzle": 205, "bed":  60, "first_bed":  60, "fan": 100, "fan_skip": 3},
+  "ABS":  {"nozzle": 240, "first_nozzle": 245, "bed": 100, "first_bed": 105, "fan":  20, "fan_skip": 5},
+  "PETG": {"nozzle": 235, "first_nozzle": 240, "bed":  85, "first_bed":  90, "fan":  50, "fan_skip": 3},
+  "ASA":  {"nozzle": 245, "first_nozzle": 250, "bed": 100, "first_bed": 105, "fan":  15, "fan_skip": 5},
+  "TPU":  {"nozzle": 230, "first_nozzle": 235, "bed":  45, "first_bed":  45, "fan":  30, "fan_skip": 2}
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!-- Code/gcode file: document with folded corner and </> symbol inside -->
+  <path fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+    d="M4 2 H15 L20 7 V22 H4 Z
+       M15 2 V7 H20
+       M8 12 L6 14 L8 16
+       M16 12 L14 14 L16 16
+       M13 11 L11 17" />
+</svg>
